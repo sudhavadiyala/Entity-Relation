@@ -1,11 +1,14 @@
 package org.example.evaluations.evaluation.models;
 
+import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
-import jakarta.persistence.ManyToMany;
 import jakarta.persistence.OneToMany;
+import jakarta.persistence.Table;
 
 import java.util.*;
 
+@Entity
+@Table(name = "INSTAGRAM_USER")
 public class InstagramUser {
     @Id
     private UUID id;
