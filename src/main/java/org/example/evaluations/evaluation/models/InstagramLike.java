@@ -9,7 +9,6 @@ public class InstagramLike {
     @Id
     private UUID id;
 
-    @ManyToOne
     private InstagramPost post;
 
     private InstagramUser user;
