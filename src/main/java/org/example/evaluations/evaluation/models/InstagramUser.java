@@ -1,7 +1,8 @@
 package org.example.evaluations.evaluation.models;
 
 import jakarta.persistence.Id;
-
+import jakarta.persistence.ManyToMany;
+import jakarta.persistence.OneToMany;
 
 import java.util.*;
 
@@ -11,9 +12,12 @@ public class InstagramUser {
 
     private String name;
 
+    @OneToMany
     private Set<InstagramPage> pages = new HashSet<>();
 
+    @OneToMany
     private List<InstagramLike> instagramLikes = new ArrayList<>();
 
+    @OneToMany
     private List<InstagramComment> instagramComments = new ArrayList<>();
 }
