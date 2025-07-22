@@ -10,12 +10,10 @@ import java.util.List;
 import java.util.UUID;
 
 @Entity
-@Table(name = "INSTAGRAM_POST")
 public class InstagramPost {
     @Id
     private UUID id;
 
-    @Column(name = "instagram_page_id")
     private InstagramPage instagramPage;
 
     @OneToMany(mappedBy = "instagramPost")

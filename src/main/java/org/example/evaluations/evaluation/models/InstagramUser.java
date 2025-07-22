@@ -8,7 +8,6 @@ import jakarta.persistence.Table;
 import java.util.*;
 
 @Entity
-@Table(name = "INSTAGRAM_USER")
 public class InstagramUser {
     @Id
     private UUID id;
