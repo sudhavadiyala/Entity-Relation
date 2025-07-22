@@ -14,12 +14,14 @@ public class InstagramComment {
     @Id
     private UUID id;
 
+    @ManyToOne
     @Column(name = "post_id")
     private InstagramPost post;
 
+    @ManyToOne
     @Column(name = "user_id")
     private InstagramUser user;
 
-    
+
     private String text;
 }
