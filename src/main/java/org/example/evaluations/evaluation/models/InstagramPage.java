@@ -1,5 +1,6 @@
 package org.example.evaluations.evaluation.models;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
@@ -17,6 +18,7 @@ public class InstagramPage {
     @OneToMany
     private Set<InstagramPost> posts = new HashSet<>();
 
+    @Column(name = "creator_id")
     private InstagramUser creator;
 }
 

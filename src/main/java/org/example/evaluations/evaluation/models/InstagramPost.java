@@ -1,5 +1,6 @@
 package org.example.evaluations.evaluation.models;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.ManyToMany;
@@ -16,6 +17,7 @@ public class InstagramPost {
     @Id
     private UUID id;
 
+    @Column(name = "instagram_page_id")
     private InstagramPage instagramPage;
 
     @OneToMany
