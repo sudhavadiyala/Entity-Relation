@@ -3,8 +3,6 @@ package org.example.evaluations.evaluation.models;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
-import jakarta.persistence.ManyToMany;
-import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 
@@ -20,10 +18,10 @@ public class InstagramPost {
     @Column(name = "instagram_page_id")
     private InstagramPage instagramPage;
 
-    @OneToMany
+    @OneToMany(mappedBy = "instagramPost")
     private List<InstagramLike> instagramLikes;
 
-    @OneToMany
+    @OneToMany(mappedBy = "instagramPost")
     private List<InstagramComment> instagramComments;
 
     private String content;

@@ -15,7 +15,7 @@ public class InstagramPage {
     @Id
     private UUID id;
 
-    @OneToMany
+    @OneToMany(mappedBy = "instagramPage")
     private Set<InstagramPost> posts = new HashSet<>();
 
     @Column(name = "creator_id")

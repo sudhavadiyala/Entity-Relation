@@ -15,12 +15,12 @@ public class InstagramUser {
 
     private String name;
 
-    @OneToMany
+    @OneToMany(mappedBy = "creator")
     private Set<InstagramPage> pages = new HashSet<>();
 
-    @OneToMany
+    @OneToMany(mappedBy = "instagramUser")
     private List<InstagramLike> instagramLikes = new ArrayList<>();
 
-    @OneToMany
+    @OneToMany(mappedBy = "instagramUser")
     private List<InstagramComment> instagramComments = new ArrayList<>();
 }
