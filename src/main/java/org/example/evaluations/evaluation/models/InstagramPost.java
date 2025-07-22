@@ -1,10 +1,8 @@
 package org.example.evaluations.evaluation.models;
 
-import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.OneToMany;
-import jakarta.persistence.Table;
 
 import java.util.List;
 import java.util.UUID;
@@ -16,10 +14,10 @@ public class InstagramPost {
 
     private InstagramPage instagramPage;
 
-    @OneToMany(mappedBy = "instagramPost")
+    @OneToMany(mappedBy = "post")
     private List<InstagramLike> instagramLikes;
 
-    @OneToMany(mappedBy = "instagramPost")
+    @OneToMany(mappedBy = "post")
     private List<InstagramComment> instagramComments;
 
     private String content;
