@@ -3,6 +3,7 @@ package org.example.evaluations.evaluation.models;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
 
 import java.util.HashSet;
@@ -17,6 +18,7 @@ public class InstagramPage {
     @OneToMany(mappedBy = "instagramPage")
     private Set<InstagramPost> posts = new HashSet<>();
 
+    @ManyToOne
     private InstagramUser creator;
 }
 

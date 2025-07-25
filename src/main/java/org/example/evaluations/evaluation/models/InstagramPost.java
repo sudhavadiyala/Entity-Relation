@@ -2,6 +2,7 @@ package org.example.evaluations.evaluation.models;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
 
 import java.util.List;
@@ -12,6 +13,7 @@ public class InstagramPost {
     @Id
     private UUID id;
 
+    @ManyToOne
     private InstagramPage instagramPage;
 
     @OneToMany(mappedBy = "post")
